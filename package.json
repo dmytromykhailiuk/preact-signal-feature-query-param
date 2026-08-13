@@ -1,6 +1,6 @@
 {
   "name": "@dmytromykhailiuk/preact-signal-feature-query-param",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Feature flags driven by a URL query param, persisted in localStorage and exposed as a typed Preact signal — validated, mapped, zero re-render.",
   "type": "module",
   "sideEffects": false,
@@ -82,5 +82,5 @@
   "bugs": {
     "url": "https://github.com/dmytromykhailiuk/preact-signal-feature-query-param/issues"
   },
-  "homepage": "https://github.com/dmytromykhailiuk/preact-signal-feature-query-param#readme"
+  "homepage": "https://dmytromykhailiuk.github.io/preact-signal-feature-query-param/"
 }
